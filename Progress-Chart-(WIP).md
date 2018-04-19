@@ -2,7 +2,7 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 
 |                       | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Plugin | Symbol Library | Written Guidelines | Design Decision |
 | --------------------- | ------------- | ------------- | --------- | ------ | -------------- | --------- |
-| **Colors**            | ✅Done        |               |           |        | ✅Done         | ✅Done   |
+| **Colors**            | ✅Done        |               | ✅Done    | ✅Done |               |           |
 | Solid Colors          |               |               |           |        |                |           |
 | ↳ Mozilla Colors      |               |               |           |        |                |           |
 | ↳ Other Colors        |               |               |           |        |                |           |
