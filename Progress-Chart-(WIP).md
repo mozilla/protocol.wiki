@@ -2,13 +2,13 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 
 |                       | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Plugin | Symbol Library | Written Guidelines | Design Decision |
 | --------------------- | ------------- | ------------- | --------- | ------ | -------------- | --------- |
-| **Colors**            | ✅Done        |               | ✅Done    | ✅Done |               |           |
+| **[Colors](https://github.com/mozilla/protocol-design-tokens/tree/master/protocol-colors)** | ✅Done | - | ✅Done | ✅Done | Later | Later |
 | Solid Colors          |               |               |           |        |                |           |
 | ↳ Mozilla Colors      |               |               |           |        |                |           |
 | ↳ Other Colors        |               |               |           |        |                |           |
 | Gradients             |               |               |           |        |                |           |
 | Patterns              |               |               |           |        |                |           |
-| **Layout**            |               |               |           |        |                |           |
+| **[Layout](https://github.com/mozilla/protocol-design-tokens/tree/master/protocol-layout)**            |               |               |           |        |                |           |
 | Spacing               |               |               |           |        |                |           |
 | ↳ Units               |               |               |           |        |                |           |
 | ↳ Margins and Padding |               |               |           |        |                |           |
