@@ -1,4 +1,6 @@
-|                       | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Templates | Plugin | Symbol Library | UI Kit(s) | 
+This is still a WIP. The idea for the chart is to track the status of all the different sections of the design system across our different deliverables.
+
+|                       | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Plugin | Symbol Library | Written Guidelines | Design Decision |
 | --------------------- | ------------- | ------------- | --------- | ------ | -------------- | --------- |
 | **Colors**            | ✅Done        |               |           |        | ✅Done         | ✅Done   |
 | Solid Colors          |               |               |           |        |                |           |
