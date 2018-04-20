@@ -2,10 +2,11 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 
 |                       | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Plugin | Symbol Library | Written Guidelines | Design Decision |
 | --------------------- | ------------- | ------------- | --------- | ------ | -------------- | --------- |
-| **[Colors](https://github.com/mozilla/protocol-design-tokens/tree/master/protocol-colors)** | ✅Done | - | ✅Done | ✅Done | Later | Later |
-| Solid Colors          |               |               |           |        |                |           |
-| ↳ Mozilla Colors      |               |               |           |        |                |           |
-| ↳ Other Colors        |               |               |           |        |                |           |
+| **[Colors](https://github.com/mozilla/protocol-design-tokens/tree/master/protocol-colors)** | | | | | | |
+| Solid Colors          | ✅Done        | -             | ✅Done    | ✅Done| Later           | 🚧WIP    |
+| ↳ Mozilla Colors      | ✅Done        | -             | ✅Done    | ✅Done| Later           | 🚧WIP    |
+| ↳ UI Colors           | 🚧WIP         | -             | Soon      | Soon  | Later            | 🚧WIP    |
+| ↳ Other Colors        | Later         | -             | Later     | -      | -               | -        |
 | Gradients             |               |               |           |        |                |           |
 | Patterns              |               |               |           |        |                |           |
 | **[Layout](https://github.com/mozilla/protocol-design-tokens/tree/master/protocol-layout)**            |               |               |           |        |                |           |
