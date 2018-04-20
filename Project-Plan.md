@@ -1,109 +1,65 @@
-A metaphor
+## A metaphor
 Let’s think for a minute about building a house. First, we need a blueprint, a permit, and an architect. And then we need a plot of land, and a bulldozer, and some concrete. We need to work with lumber to build a frame, and then we need to think about plumbing and electricity. That’s the kind of work we did in Q1. We built the frame, and made a plan for connecting the pipes and the wires. 
 
 Now it’s time to put stuff in the house: wallpaper, and paint, and carpet, and furniture. That’s the Q2 work.
 
-A plan
+## A plan
 There are two basic parts to the work that needs to be done.
-
-    Making design decisions
-
-    Documenting those decisions, and making them consumable
+1. Making design decisions
+2. Documenting those decisions, and making them consumable
 
 
 We’ll run these 2 streams of work in parallel.
 
-    Vince and Michael will work on Making the Design Decisions (more about what this means in a minute).
-
-    Michael and Craig will work on Documenting them and Making them Consumable, which, in this context means: Adding them to the documentation site, building the components in code, adding them to the sketch UI library, [etc.]
-
-    Other members of the websites team will join those efforts as needed.
-
+- Vince and Michael will work on Making the Design Decisions (more about what this means in a minute).
+- Michael and Craig will work on Documenting them and Making them Consumable, which, in this context means: Adding them to the documentation site, building the components in code, adding them to the sketch UI library, [etc.]
+- Other members of the websites team will join those efforts as needed.
 
 We'll work in 3-week sprints. Our next sprint starts on Monday, April 9. 
 
 For three weeks, we'll build prototype pages with real content from the website, so we can make design decisions in context. We’ll use the /security pages to begin. The content on these pages will give us a sandbox to make sure that our system works in real life. In order to apply the design system to these simple text-only pages, we'll have to define the following:
 
-    Typography
-
-    Fonts
-
-    Scale
-
-    Usage
-
-    Text-color
-
-    Layout
-
-    Spacing
-
-    Grid
-
-    Breakpoints
-
-    Color
-
-    Interface
-
-    Accessibility
-
-    Component
-
-    Simple
-
-    Lists
-
-    Links
-
-    Default
-
-    Hover
-
-    Pressed
-
-    Complex
-
-    Local Navigation
+- Typography
+  - Fonts
+  - Scale
+  - Usage
+  - Text-color
+- Layout
+  - Spacing
+  - Grid
+  - Breakpoints
+- Color
+  - Interface
+  - Accessibility
+- Component
+  - Simple
+    - Lists
+    - Links
+      - Default
+      - Hover
+      - Pressed
+    - Complex
+      - Local Navigation
 
 
 For every one of those bullet points, we need to 
-
-    make a design decision
-
-    document that decision in Sketch, add to symbol library
-
-    document in code, add to Protocol CSS framework
-
-    write guidelines for the Protocol documentation website
+1. make a design decision
+2. document that decision in Sketch, add to symbol library
+3. document in code, add to Protocol CSS framework
+4. write guidelines for the Protocol documentation website
 
 
-A place
+## A place
 This is where our design decisions exist and the deliverables/ places we can show people when referring to the Design System. 
 
-Code
-	
-Sketch
-	
-Definition
-Design Tokens
-	
-Plugin
-	
-The small choices that affect most components (color, typography, spacing, etc.)
-CSS Framework
-	
-Symbol Library
-	
-A central location to grab components from and start building pages.
-Templates
-	
-UI Kit(s)
-	
-Pre-built pages that can be used for either testing new ideas or as a starting point for a new page on the website.
+| Code | Sketch | Definition |
+| - | - | - |
+| Design Tokens | Plugin | The small choices that affect most components (color, typography, spacing, etc.) |
+| CSS Framework | Symbol Library | A central location to grab components from and start building pages. |
+| Templates | UI Kit(s) | Pre-built pages that can be used for either testing new ideas or as a starting point for a new page on the website. |
 
 
-A list
+## A list
 Here’s an (ongoing) list of all the Design Decisions we will need to make.
 
     Colors
