@@ -1,5 +1,11 @@
 This is still a WIP. The idea for the chart is to track the status of all the different sections of the design system across our different deliverables.
 
+### Key
+| Label | Definition                              |
+| Soon  | Before PDX Work Week (April 20 - May 7) |
+| PDX   | During PDX Work Week (May 7 - May 11)   |
+| Later | After PDX Work Week  (May 11 - ∞)       |
+
 ## Colors
 
 | | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Sketch Plugin | Symbol Library | Written Guidelines | Design Decision |
@@ -8,7 +14,7 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 | ↳ Brand Colors                   | ✅ Done | - | ✅ Done     | ✅ Done     | Later      | 🚧 WIP      |
 | ↳ UI Colors                      | 🚧 WIP  | - | Soon        | Soon       | Later      | 🚧 WIP      |
 | ↳ Other Colors                   | -       | - | Later      | -           | -          | -          |
-| Gradients                        | ✅ Done | - |            |             |            |            |
+| Gradients                        | ✅ Done | - | ✅ Done     | Later        |            |            |
 | Patterns                         | Later   | - |            |             |            |            |
 
 ## Layout
