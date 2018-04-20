@@ -1,15 +1,20 @@
 This is still a WIP. The idea for the chart is to track the status of all the different sections of the design system across our different deliverables.
 
-| | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Plugin | Symbol Library | Written Guidelines | Design Decision |
+## [Colors](https://github.com/mozilla/protocol-design-tokens/tree/master/protocol-colors)
+
+| | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Sketch Plugin | Symbol Library | Written Guidelines | Design Decision |
 | -------------------------------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
-| **[Colors](https://github.com/mozilla/protocol-design-tokens/tree/master/protocol-colors)**        | | | | | | |
 | Solid Colors                     | ✅Done     | -           | ✅Done     | ✅Done     | Later      | 🚧WIP      |
 | ↳ Brand Colors                   | ✅Done     | -           | ✅Done     | ✅Done     | Later      | 🚧WIP      |
 | ↳ UI Colors                      | 🚧WIP      | -           | Soon       | Soon      | Later      | 🚧WIP      |
 | ↳ Other Colors                   | -          | -           | Later      | -         | -          | -          |
 | Gradients                        |            |             |            |           |            |            |
 | Patterns                         |            |             |            |           |            |            |
-| **[Layout](https://github.com/mozilla/protocol-design-tokens/tree/master/protocol-layout)**        | | | | | | |
+
+## [Layout](https://github.com/mozilla/protocol-design-tokens/tree/master/protocol-layout)
+
+| | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Sketch Plugin | Symbol Library | Written Guidelines | Design Decision |
+| -------------------------------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
 | Spacing                          |            |             |            |           |            |            |
 | ↳ Units                          |            |             |            |           |            |            |
 | ↳ Margins and Padding            |            |             |            |           |            |            |
@@ -17,7 +22,11 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 | ↳ Columns                        |            |             |            |           |            |            |
 | ↳ Gutters                        |            |             |            |           |            |            |
 | Breakpoints                      |            |             |            |           |            |            |
-| **Typography**                   | | | | | | |
+
+## Typography
+
+| | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Sketch Plugin | Symbol Library | Written Guidelines | Design Decision |
+| -------------------------------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
 | Fonts                            |            |             |            |           |            |            |
 | ↳ Mozilla Fonts                  |            |             |            |           |            |            |
 | ↳ Other Fonts                    |            |             |            |           |            |            |
@@ -27,14 +36,22 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 | ↳ Emphasis                       |            |             |            |           |            |            |
 | ↳ Links                          |            |             |            |           |            |            |
 | ↳ Lists                          |            |             |            |           |            |            |
-| **Assets**                       | | | | | | |
+
+## Assets
+
+| | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Sketch Plugin | Symbol Library | Written Guidelines | Design Decision |
+| -------------------------------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
 | Icons                            |            |             |            |           |            |            |
 | ↳ Action                         |            |             |            |           |            |            |
 | ↳ Social                         |            |             |            |           |            |            |
 | Logos                            |            |             |            |           |            |            |
 | Pictograms                       |            |             |            |           |            |            |
 | Devices                          |            |             |            |           |            |            |
-| **Buttons**                      | | | | | | |
+
+## Buttons
+
+| | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Sketch Plugin | Symbol Library | Written Guidelines | Design Decision |
+| -------------------------------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
 | Style                            |            |             |            |           |            |            |
 | Types                            |            |             |            |           |            |            |
 | ↳ Primary, Secondary, Ghost, etc |            |             |            |           |            |            |
@@ -43,7 +60,11 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 | ↳ Available on App Store         |            |             |            |           |            |            |
 | Sizes (sm, md, lg)               |            |             |            |           |            |            |
 | Behavior (hover, active, focus)  |            |             |            |           |            |            |
-| **Forms & Inputs**               | | | | | | |
+
+## Forms & Inputs
+
+| | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Sketch Plugin | Symbol Library | Written Guidelines | Design Decision |
+| -------------------------------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
 | Inputs                           |            |             |            |           |            |            |
 | ↳ Labels                         |            |             |            |           |            |            |
 | ↳ Text Input                     |            |             |            |           |            |            |
@@ -56,7 +77,11 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 | ↳ Buttons                        |            |             |            |           |            |            |
 | ↳ Hints                          |            |             |            |           |            |            |
 | ↳ Validation                     |            |             |            |           |            |            |
-| **Cards**                        | | | | | | |
+
+## Cards
+
+| | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Sketch Plugin | Symbol Library | Written Guidelines | Design Decision |
+| -------------------------------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
 | Images (1:1, 4:3)                |            |             |            |           |            |            |
 | Title                            |            |             |            |           |            |            |
 | Description                      |            |             |            |           |            |            |
@@ -64,7 +89,11 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 | Sizes (sm, md, lg)               |            |             |            |           |            |            |
 | Behavior (hover, active, focus)  |            |             |            |           |            |            |
 | Link Preview                     |            |             |            |           |            |            |
-| **Misc. Simple Components**      | | | | | | |
+
+## Misc. Simple Components
+
+| | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Sketch Plugin | Symbol Library | Written Guidelines | Design Decision |
+| -------------------------------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
 | Accordion                        |            |             |            |           |            |            |
 | Breadcrumb                       |            |             |            |           |            |            |
 | Dropdown                         |            |             |            |           |            |            |
@@ -73,25 +102,45 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 | Tabs                             |            |             |            |           |            |            |
 | Tags                             |            |             |            |           |            |            |
 | Tooltips                         |            |             |            |           |            |            |
-| **Navigation**                   | | | | | | |
+
+## Navigation
+
+| | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Sketch Plugin | Symbol Library | Written Guidelines | Design Decision |
+| -------------------------------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
 | Global                           |            |             |            |           |            |            |
 | ↳ Header                         |            |             |            |           |            |            |
 | ↳ Footer                         |            |             |            |           |            |            |
 | Local                            |            |             |            |           |            |            |
 | ↳ Horizontal                     |            |             |            |           |            |            |
 | ↳ Vertical                       |            |             |            |           |            |            |
-| **Hero Billboard**               | | | | | | |
-| **Modal**                        | | | | | | |
+
+## Hero Billboard
+
+| | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Sketch Plugin | Symbol Library | Written Guidelines | Design Decision |
+| -------------------------------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
+
+## Modal
+
+| | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Sketch Plugin | Symbol Library | Written Guidelines | Design Decision |
+| -------------------------------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
 | Confirmation Modal               |            |             |            |           |            |            |
 | Tour Modal                       |            |             |            |           |            |            |
 | ↳ Container                      |            |             |            |           |            |            |
 | ↳ Navigation                     |            |             |            |           |            |            |
 | ↳ Image(s)                       |            |             |            |           |            |            |
-| **Motion**                       | | | | | | |
+
+## Motion
+
+| | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Sketch Plugin | Symbol Library | Written Guidelines | Design Decision |
+| -------------------------------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
 | Progress Indicator               |            |             |            |           |            |            |
 | Transitions                      |            |             |            |           |            |            |
 | Loading States                   |            |             |            |           |            |            |
-| **Audio**                        | | | | | | |
+
+## Audio
+
+| | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Sketch Plugin | Symbol Library | Written Guidelines | Design Decision |
+| -------------------------------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
 | Player                           |            |             |            |           |            |            |
 | ↳ Tracking                       |            |             |            |           |            |            |
 | ↳ Actions (Play, Pause, etc.)    |            |             |            |           |            |            |
@@ -100,7 +149,15 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 | ↳ Title                          |            |             |            |           |            |            |
 | ↳ Description                    |            |             |            |           |            |            |
 | ↳ Actions (Share, Subscribe, etc)|            |             |            |           |            |            |
-| **Video**                        | | | | | | |
+
+## Video
+
+| | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Sketch Plugin | Symbol Library | Written Guidelines | Design Decision |
+| -------------------------------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
 | Player                           |            |             |            |           |            |            |
 | Container                        |            |             |            |           |            |            |
-| **Data Visualization**           | | | | | | |
+
+## Data Visualization
+
+| | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Sketch Plugin | Symbol Library | Written Guidelines | Design Decision |
+| -------------------------------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
