@@ -3,116 +3,116 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 ## Colors
 
 | | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Sketch Plugin | Symbol Library | Written Guidelines | Design Decision |
-| -------------------------------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
-| Solid Colors                     | ✅Done     | -           | ✅Done     | ✅Done     | Later      | 🚧WIP      |
-| ↳ Brand Colors                   | ✅Done     | -           | ✅Done     | ✅Done     | Later      | 🚧WIP      |
-| ↳ UI Colors                      | 🚧WIP      | -           | Soon       | Soon      | Later      | 🚧WIP      |
-| ↳ Other Colors                   | -          | -           | Later      | -         | -          | -          |
-| Gradients                        |            |             |            |           |            |            |
-| Patterns                         |            |             |            |           |            |            |
+| -------------------------------- | ---------- | ---------- | ----------- | ----------- | ---------- | ---------- |
+| Solid Colors                     | ✅ Done | - | ✅ Done     | ✅ Done     | Later      | 🚧 WIP      |
+| ↳ Brand Colors                   | ✅ Done | - | ✅ Done     | ✅ Done     | Later      | 🚧 WIP      |
+| ↳ UI Colors                      | 🚧 WIP  | - | Soon        | Soon       | Later      | 🚧 WIP      |
+| ↳ Other Colors                   | -       | - | Later      | -           | -          | -          |
+| Gradients                        | ✅ Done | - |            |             |            |            |
+| Patterns                         | Later   | - |            |             |            |            |
 
 ## Layout
 
 | | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Sketch Plugin | Symbol Library | Written Guidelines | Design Decision |
 | -------------------------------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
-| Spacing                          |            |             |            |           |            |            |
-| ↳ Units                          |            |             |            |           |            |            |
-| ↳ Margins and Padding            |            |             |            |           |            |            |
-| Grid System                      |            |             |            |           |            |            |
-| ↳ Columns                        |            |             |            |           |            |            |
-| ↳ Gutters                        |            |             |            |           |            |            |
-| Breakpoints                      |            |             |            |           |            |            |
+| Spacing                          |            |            |            |            |            |            |
+| ↳ Units                          |            |            |            |            |            |            |
+| ↳ Margins and Padding            |            |            |            |            |            |            |
+| Grid System                      |            |            |            |            |            |            |
+| ↳ Columns                        |            |            |            |            |            |            |
+| ↳ Gutters                        |            |            |            |            |            |            |
+| Breakpoints                      |            |            |            |            |            |            |
 
 ## Typography
 
 | | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Sketch Plugin | Symbol Library | Written Guidelines | Design Decision |
 | -------------------------------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
-| Fonts                            |            |             |            |           |            |            |
-| ↳ Mozilla Fonts                  |            |             |            |           |            |            |
-| ↳ Other Fonts                    |            |             |            |           |            |            |
-| Styles                           |            |             |            |           |            |            |
-| ↳ Scale                          |            |             |            |           |            |            |
-| ↳ Color                          |            |             |            |           |            |            |
-| ↳ Emphasis                       |            |             |            |           |            |            |
-| ↳ Links                          |            |             |            |           |            |            |
-| ↳ Lists                          |            |             |            |           |            |            |
+| Fonts                            |            |            |            |            |            |            |
+| ↳ Mozilla Fonts                  |            |            |            |            |            |            |
+| ↳ Other Fonts                    |            |            |            |            |            |            |
+| Styles                           |            |            |            |            |            |            |
+| ↳ Scale                          |            |            |            |            |            |            |
+| ↳ Color                          |            |            |            |            |            |            |
+| ↳ Emphasis                       |            |            |            |            |            |            |
+| ↳ Links                          |            |            |            |            |            |            |
+| ↳ Lists                          |            |            |            |            |            |            |
 
 ## Assets
 
 | | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Sketch Plugin | Symbol Library | Written Guidelines | Design Decision |
 | -------------------------------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
-| Icons                            |            |             |            |           |            |            |
-| ↳ Action                         |            |             |            |           |            |            |
-| ↳ Social                         |            |             |            |           |            |            |
-| Logos                            |            |             |            |           |            |            |
-| Pictograms                       |            |             |            |           |            |            |
-| Devices                          |            |             |            |           |            |            |
+| Icons                            |            |            |            |            |            |            |
+| ↳ Action                         |            |            |            |            |            |            |
+| ↳ Social                         |            |            |            |            |            |            |
+| Logos                            |            |            |            |            |            |            |
+| Pictograms                       |            |            |            |            |            |            |
+| Devices                          |            |            |            |            |            |            |
 
 ## Buttons
 
 | | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Sketch Plugin | Symbol Library | Written Guidelines | Design Decision |
 | -------------------------------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
-| Style                            |            |             |            |           |            |            |
-| Types                            |            |             |            |           |            |            |
-| ↳ Primary, Secondary, Ghost, etc |            |             |            |           |            |            |
-| ↳ Download (Firefox)             |            |             |            |           |            |            |
-| ↳ Subscribe (Podcasts, RSS)      |            |             |            |           |            |            |
-| ↳ Available on App Store         |            |             |            |           |            |            |
-| Sizes (sm, md, lg)               |            |             |            |           |            |            |
-| Behavior (hover, active, focus)  |            |             |            |           |            |            |
+| Style                            |            |            |            |            |            |            |
+| Types                            |            |            |            |            |            |            |
+| ↳ Primary, Secondary, Ghost, etc |            |            |            |            |            |            |
+| ↳ Download (Firefox)             |            |            |            |            |            |            |
+| ↳ Subscribe (Podcasts, RSS)      |            |            |            |            |            |            |
+| ↳ Available on App Store         |            |            |            |            |            |            |
+| Sizes (sm, md, lg)               |            |            |            |            |            |            |
+| Behavior (hover, active, focus)  |            |            |            |            |            |            |
 
 ## Forms & Inputs
 
 | | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Sketch Plugin | Symbol Library | Written Guidelines | Design Decision |
 | -------------------------------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
-| Inputs                           |            |             |            |           |            |            |
-| ↳ Labels                         |            |             |            |           |            |            |
-| ↳ Text Input                     |            |             |            |           |            |            |
-|   ↳ Types (Search, Filter, etc.) |            |             |            |           |            |            |
-| ↳ Checkboxes                     |            |             |            |           |            |            |
-| ↳ Radios                         |            |             |            |           |            |            |
-| ↳ Disabled State                 |            |             |            |           |            |            |
-| Style                            |            |             |            |           |            |            |
-| ↳ Inputs                         |            |             |            |           |            |            |
-| ↳ Buttons                        |            |             |            |           |            |            |
-| ↳ Hints                          |            |             |            |           |            |            |
-| ↳ Validation                     |            |             |            |           |            |            |
+| Inputs                           |            |            |            |            |            |            |
+| ↳ Labels                         |            |            |            |            |            |            |
+| ↳ Text Input                     |            |            |            |            |            |            |
+|   ↳ Types (Search, Filter, etc.) |            |            |            |            |            |            |
+| ↳ Checkboxes                     |            |            |            |            |            |            |
+| ↳ Radios                         |            |            |            |            |            |            |
+| ↳ Disabled State                 |            |            |            |            |            |            |
+| Style                            |            |            |            |            |            |            |
+| ↳ Inputs                         |            |            |            |            |            |            |
+| ↳ Buttons                        |            |            |            |            |            |            |
+| ↳ Hints                          |            |            |            |            |            |            |
+| ↳ Validation                     |            |            |            |            |            |            |
 
 ## Cards
 
 | | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Sketch Plugin | Symbol Library | Written Guidelines | Design Decision |
 | -------------------------------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
-| Images (1:1, 4:3)                |            |             |            |           |            |            |
-| Title                            |            |             |            |           |            |            |
-| Description                      |            |             |            |           |            |            |
-| Icon                             |            |             |            |           |            |            |
-| Sizes (sm, md, lg)               |            |             |            |           |            |            |
-| Behavior (hover, active, focus)  |            |             |            |           |            |            |
-| Link Preview                     |            |             |            |           |            |            |
+| Images (1:1, 4:3)                |            |            |            |            |            |            |
+| Title                            |            |            |            |            |            |            |
+| Description                      |            |            |            |            |            |            |
+| Icon                             |            |            |            |            |            |            |
+| Sizes (sm, md, lg)               |            |            |            |            |            |            |
+| Behavior (hover, active, focus)  |            |            |            |            |            |            |
+| Link Preview                     |            |            |            |            |            |            |
 
 ## Misc. Simple Components
 
 | | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Sketch Plugin | Symbol Library | Written Guidelines | Design Decision |
 | -------------------------------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
-| Accordion                        |            |             |            |           |            |            |
-| Breadcrumb                       |            |             |            |           |            |            |
-| Dropdown                         |            |             |            |           |            |            |
-| Language Toggle                  |            |             |            |           |            |            |
-| Pagination                       |            |             |            |           |            |            |
-| Tabs                             |            |             |            |           |            |            |
-| Tags                             |            |             |            |           |            |            |
-| Tooltips                         |            |             |            |           |            |            |
+| Accordion                        |            |            |            |            |            |            |
+| Breadcrumb                       |            |            |            |            |            |            |
+| Dropdown                         |            |            |            |            |            |            |
+| Language Toggle                  |            |            |            |            |            |            |
+| Pagination                       |            |            |            |            |            |            |
+| Tabs                             |            |            |            |            |            |            |
+| Tags                             |            |            |            |            |            |            |
+| Tooltips                         |            |            |            |            |            |            |
 
 ## Navigation
 
 | | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Sketch Plugin | Symbol Library | Written Guidelines | Design Decision |
 | -------------------------------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
-| Global                           |            |             |            |           |            |            |
-| ↳ Header                         |            |             |            |           |            |            |
-| ↳ Footer                         |            |             |            |           |            |            |
-| Local                            |            |             |            |           |            |            |
-| ↳ Horizontal                     |            |             |            |           |            |            |
-| ↳ Vertical                       |            |             |            |           |            |            |
+| Global                           |            |            |            |            |            |            |
+| ↳ Header                         |            |            |            |            |            |            |
+| ↳ Footer                         |            |            |            |            |            |            |
+| Local                            |            |            |            |            |            |            |
+| ↳ Horizontal                     |            |            |            |            |            |            |
+| ↳ Vertical                       |            |            |            |            |            |            |
 
 ## Hero Billboard
 
@@ -123,39 +123,39 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 
 | | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Sketch Plugin | Symbol Library | Written Guidelines | Design Decision |
 | -------------------------------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
-| Confirmation Modal               |            |             |            |           |            |            |
-| Tour Modal                       |            |             |            |           |            |            |
-| ↳ Container                      |            |             |            |           |            |            |
-| ↳ Navigation                     |            |             |            |           |            |            |
-| ↳ Image(s)                       |            |             |            |           |            |            |
+| Confirmation Modal               |            |            |            |            |            |            |
+| Tour Modal                       |            |            |            |            |            |            |
+| ↳ Container                      |            |            |            |            |            |            |
+| ↳ Navigation                     |            |            |            |            |            |            |
+| ↳ Image(s)                       |            |            |            |            |            |            |
 
 ## Motion
 
 | | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Sketch Plugin | Symbol Library | Written Guidelines | Design Decision |
 | -------------------------------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
-| Progress Indicator               |            |             |            |           |            |            |
-| Transitions                      |            |             |            |           |            |            |
-| Loading States                   |            |             |            |           |            |            |
+| Progress Indicator               |            |            |            |            |            |            |
+| Transitions                      |            |            |            |            |            |            |
+| Loading States                   |            |            |            |            |            |            |
 
 ## Audio
 
 | | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Sketch Plugin | Symbol Library | Written Guidelines | Design Decision |
 | -------------------------------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
-| Player                           |            |             |            |           |            |            |
-| ↳ Tracking                       |            |             |            |           |            |            |
-| ↳ Actions (Play, Pause, etc.)    |            |             |            |           |            |            |
-| Container                        |            |             |            |           |            |            |
-| ↳ Image                          |            |             |            |           |            |            |
-| ↳ Title                          |            |             |            |           |            |            |
-| ↳ Description                    |            |             |            |           |            |            |
-| ↳ Actions (Share, Subscribe, etc)|            |             |            |           |            |            |
+| Player                           |            |            |            |            |            |            |
+| ↳ Tracking                       |            |            |            |            |            |            |
+| ↳ Actions (Play, Pause, etc.)    |            |            |            |            |            |            |
+| Container                        |            |            |            |            |            |            |
+| ↳ Image                          |            |            |            |            |            |            |
+| ↳ Title                          |            |            |            |            |            |            |
+| ↳ Description                    |            |            |            |            |            |            |
+| ↳ Actions (Share, Subscribe, etc)|            |            |            |            |            |            |
 
 ## Video
 
 | | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Sketch Plugin | Symbol Library | Written Guidelines | Design Decision |
 | -------------------------------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
-| Player                           |            |             |            |           |            |            |
-| Container                        |            |             |            |           |            |            |
+| Player                           |            |            |            |            |            |            |
+| Container                        |            |            |            |            |            |            |
 
 ## Data Visualization
 
