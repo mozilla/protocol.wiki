@@ -3,9 +3,9 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 | | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Plugin | Symbol Library | Written Guidelines | Design Decision |
 | -------------------------------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
 | **[Colors](https://github.com/mozilla/protocol-design-tokens/tree/master/protocol-colors)**        | | | | | | |
-| Solid Colors                     | ✅ Done    | -           | ✅ Done    | ✅ Done    | Later      | 🚧 WIP      |
-| ↳ Brand Colors                   | ✅ Done    | -           | ✅ Done    | ✅ Done    | Later      | 🚧 WIP      |
-| ↳ UI Colors                      | 🚧 WIP     | -           | Soon       | Soon      | Later      | 🚧 WIP      |
+| Solid Colors                     | ✅Done     | -           | ✅Done     | ✅Done     | Later      | 🚧WIP      |
+| ↳ Brand Colors                   | ✅Done     | -           | ✅Done     | ✅Done     | Later      | 🚧WIP      |
+| ↳ UI Colors                      | 🚧WIP      | -           | Soon       | Soon      | Later      | 🚧WIP      |
 | ↳ Other Colors                   | -          | -           | Later      | -         | -          | -          |
 | Gradients                        |            |             |            |           |            |            |
 | Patterns                         |            |             |            |           |            |            |
