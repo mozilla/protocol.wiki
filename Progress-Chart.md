@@ -1,6 +1,6 @@
 This is still a WIP. The idea for the chart is to track the status of all the different sections of the design system across our different deliverables.
 
-## [Colors](https://github.com/mozilla/protocol-design-tokens/tree/master/protocol-colors)
+## Colors
 
 | | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Sketch Plugin | Symbol Library | Written Guidelines | Design Decision |
 | -------------------------------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
@@ -11,7 +11,7 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 | Gradients                        |            |             |            |           |            |            |
 | Patterns                         |            |             |            |           |            |            |
 
-## [Layout](https://github.com/mozilla/protocol-design-tokens/tree/master/protocol-layout)
+## Layout
 
 | | [Design Tokens](https://github.com/mozilla/protocol-design-tokens) | [CSS Framework](https://github.com/mozilla/protocol) | Sketch Plugin | Symbol Library | Written Guidelines | Design Decision |
 | -------------------------------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
