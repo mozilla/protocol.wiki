@@ -1,13 +1,13 @@
 This is still a WIP. The idea for the chart is to track the status of all the different sections of the design system across our different deliverables.
 
-### Key
+## **Key**
 | Label | Definition                              |
 | ----- | ----------------------------------------|
 | Soon  | Before PDX Work Week (April 20 - May 7) |
 | PDX   | During PDX Work Week (May 7 - May 11)   |
 | Later | After PDX Work Week  (May 11 - ∞)       |
 
-## Colors
+# **Colors**
 |                                  | Design Tokens | CSS Framework | Sketch Plugin | Symbol Library | Written Guidelines | Design Decisions |
 | -------------------------------- | ------------- | ------------- | ------------- | -------------- | ------------------ | ---------------- |
 | Solid Colors                     | ✅ Done       | -              | ✅ Done       | ✅ Done        | Later              | 🚧 WIP           |
@@ -17,7 +17,7 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 | Gradients                        | ✅ Done       | -              | ✅ Done       | Later          | Later              | Later            |
 | Patterns                         | Later         | -              | Later         | Later         | Later              | Later            |
 
-## Layout
+# **Layout**
 |                                  | Design Tokens | CSS Framework | Sketch Plugin | Symbol Library | Written Guidelines | Design Decisions |
 | -------------------------------- | ------------- | ------------- | ------------- | -------------- | ------------------ | ---------------- |
 | Spacing                          |               |               |               |                |                    |                  |
@@ -28,7 +28,7 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 | ↳ Gutters                        |               |               |               |                |                    |                  |
 | Breakpoints                      |               |               |               |                |                    |                  |
 
-## Typography
+# **Typography**
 |                                  | Design Tokens | CSS Framework | Sketch Plugin | Symbol Library | Written Guidelines | Design Decisions |
 | -------------------------------- | ------------- | ------------- | ------------- | -------------- | ------------------ | ---------------- |
 | Fonts                            |               |               |               |                |                    |                  |
@@ -41,7 +41,7 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 | ↳ Links                          |               |               |               |                |                    |                  |
 | ↳ Lists                          |               |               |               |                |                    |                  |
 
-## Assets
+# **Assets**
 |                                  | Design Tokens | CSS Framework | Sketch Plugin | Symbol Library | Written Guidelines | Design Decisions |
 | -------------------------------- | ------------- | ------------- | ------------- | -------------- | ------------------ | ---------------- |
 | Icons                            |               |               |               |                |                    |                  |
@@ -51,7 +51,7 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 | Pictograms                       |               |               |               |                |                    |                  |
 | Devices                          |               |               |               |                |                    |                  |
 
-## Buttons
+# **Buttons**
 |                                  | Design Tokens | CSS Framework | Sketch Plugin | Symbol Library | Written Guidelines | Design Decisions |
 | -------------------------------- | ------------- | ------------- | ------------- | -------------- | ------------------ | ---------------- |
 | Style                            |               |               |               |                |                    |                  |
@@ -63,7 +63,7 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 | Sizes (sm, md, lg)               |               |               |               |                |                    |                  |
 | Behavior (hover, active, focus)  |               |               |               |                |                    |                  |
 
-## Forms & Inputs
+# **Forms & Inputs**
 |                                  | Design Tokens | CSS Framework | Sketch Plugin | Symbol Library | Written Guidelines | Design Decisions |
 | -------------------------------- | ------------- | ------------- | ------------- | -------------- | ------------------ | ---------------- |
 | Inputs                           |               |               |               |                |                    |                  |
@@ -79,7 +79,7 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 | ↳ Hints                          |               |               |               |                |                    |                  |
 | ↳ Validation                     |               |               |               |                |                    |                  |
 
-## Cards
+# **Cards**
 |                                  | Design Tokens | CSS Framework | Sketch Plugin | Symbol Library | Written Guidelines | Design Decisions |
 | -------------------------------- | ------------- | ------------- | ------------- | -------------- | ------------------ | ---------------- |
 | Images (1:1, 4:3)                |               |               |               |                |                    |                  |
@@ -90,7 +90,7 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 | Behavior (hover, active, focus)  |               |               |               |                |                    |                  |
 | Link Preview                     |               |               |               |                |                    |                  |
 
-## Misc. Simple Components
+# **Misc. Simple Components**
 |                                  | Design Tokens | CSS Framework | Sketch Plugin | Symbol Library | Written Guidelines | Design Decisions |
 | -------------------------------- | ------------- | ------------- | ------------- | -------------- | ------------------ | ---------------- |
 | Accordion                        |               |               |               |                |                    |                  |
@@ -102,7 +102,7 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 | Tags                             |               |               |               |                |                    |                  |
 | Tooltips                         |               |               |               |                |                    |                  |
 
-## Navigation
+# **Navigation**
 |                                  | Design Tokens | CSS Framework | Sketch Plugin | Symbol Library | Written Guidelines | Design Decisions |
 | -------------------------------- | ------------- | ------------- | ------------- | -------------- | ------------------ | ---------------- |
 | Global                           |               |               |               |                |                    |                  |
@@ -112,11 +112,11 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 | ↳ Horizontal                     |               |               |               |                |                    |                  |
 | ↳ Vertical                       |               |               |               |                |                    |                  |
 
-## Hero Billboard
+# **Hero Billboard**
 |                                  | Design Tokens | CSS Framework | Sketch Plugin | Symbol Library | Written Guidelines | Design Decisions |
 | -------------------------------- | ------------- | ------------- | ------------- | -------------- | ------------------ | ---------------- |
 
-## Modal
+# **Modal**
 |                                  | Design Tokens | CSS Framework | Sketch Plugin | Symbol Library | Written Guidelines | Design Decisions |
 | -------------------------------- | ------------- | ------------- | ------------- | -------------- | ------------------ | ---------------- |
 | Confirmation Modal               |               |               |               |                |                    |                  |
@@ -125,14 +125,14 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 | ↳ Navigation                     |               |               |               |                |                    |                  |
 | ↳ Image(s)                       |               |               |               |                |                    |                  |
 
-## Motion
+# **Motion**
 |                                  | Design Tokens | CSS Framework | Sketch Plugin | Symbol Library | Written Guidelines | Design Decisions |
 | -------------------------------- | ------------- | ------------- | ------------- | -------------- | ------------------ | ---------------- |
 | Progress Indicator               |               |               |               |                |                    |                  |
 | Transitions                      |               |               |               |                |                    |                  |
 | Loading States                   |               |               |               |                |                    |                  |
 
-## Audio
+# **Audio**
 |                                  | Design Tokens | CSS Framework | Sketch Plugin | Symbol Library | Written Guidelines | Design Decisions |
 | -------------------------------- | ------------- | ------------- | ------------- | -------------- | ------------------ | ---------------- |
 | Player                           |               |               |               |                |                    |                  |
@@ -144,12 +144,12 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 | ↳ Description                    |               |               |               |                |                    |                  |
 | ↳ Actions (Share, Subscribe, etc)|               |               |               |                |                    |                  |
 
-## Video
+# **Video**
 |                                  | Design Tokens | CSS Framework | Sketch Plugin | Symbol Library | Written Guidelines | Design Decisions |
 | -------------------------------- | ------------- | ------------- | ------------- | -------------- | ------------------ | ---------------- |
 | Player                           |               |               |               |                |                    |                  |
 | Container                        |               |               |               |                |                    |                  |
 
-## Data Visualization
+# **Data Visualization**
 |                                  | Design Tokens | CSS Framework | Sketch Plugin | Symbol Library | Written Guidelines | Design Decisions |
 | -------------------------------- | ------------- | ------------- | ------------- | -------------- | ------------------ | ---------------- |
