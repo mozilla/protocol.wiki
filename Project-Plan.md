@@ -62,100 +62,33 @@ This is where our design decisions exist and the deliverables/ places we can sho
 ## A list
 Here’s an (ongoing) list of all the Design Decisions we will need to make.
 
-    Colors
-
-    Brand Colors
-
-    Mozilla
-
-    Black
-
-    White
-
-    Neon Blue
-
-    Lemon Yellow
-
-    Warm Red
-
-    Neon Green
-
-    Dark Purple
-
-    Dark Green
-
-    Dark Blue
-
-    Dark Grey
-
-    Light Grey
-
-    Gradients
-
-    ...
-
-    Patterns
-
-    ...
-
-    Firefox (Photon)
-
-    Blue
-
-    Teal
-
-    Magenta
-
-    Green
-
-    Yellow
-
-    Red
-
-    Purple
-
-    Orange
-
-    Ink
-
-    Grey
-
-    White
-
-    Interface Colors
-
-    Solid Colors
-
-    Grey 1-5 (a scale of light to dark)
-
-    Primary 1-5 (a scale of light to dark)
-
-    Secondary 1-5 (a scale of light to dark) 
-
-    More colors here ?
-
-    Accessibility
-
-    Guidelines for color combinations that pass WCAG contrast testing
-
-    Usage
-
-    Success
-
-    Define this color
-
-    Warning
-
-    Define this color
-
-    Error
-
-    Define this color
-
-
-    Assets
-
-    Icons
+- Colors
+  - Brand Colors
+    - Mozilla
+      - Solid Colors
+        - ...
+      - Gradients
+        - ...
+      - Patterns
+        - ...
+    - Firefox (Photon)
+  - Interface Colors
+    - Solid Colors
+    - Grey 1-5 (a scale of light to dark)
+    - Primary 1-5 (a scale of light to dark)
+    - Secondary 1-5 (a scale of light to dark)
+    - More colors here ?
+  - Accessibility
+    - Guidelines for color combinations that pass WCAG contrast testing
+  - Usage
+    - Success
+      - Define this color
+    - Warning
+      - Define this color
+    - Error
+      - Define this color
+- Assets
+  - Icons
 
     Interface icons
 
