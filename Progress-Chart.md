@@ -4,9 +4,9 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 | --------------------- | ------------- | ------------- | --------- | ------ | -------------- | --------- |
 | **[Colors](https://github.com/mozilla/protocol-design-tokens/tree/master/protocol-colors)** | | | | | | |
 | Solid Colors          | ✅Done        | -             | ✅Done    | ✅Done| Later           | 🚧WIP    |
-| ↳ Mozilla Colors      | ✅Done        | -             | ✅Done    | ✅Done| Later           | 🚧WIP    |
+| ↳ Brand Colors        | ✅Done        | -             | ✅Done    | ✅Done| Later           | 🚧WIP    |
 | ↳ UI Colors           | 🚧WIP         | -             | Soon      | Soon  | Later            | 🚧WIP    |
-| ↳ Other Colors        | Later         | -             | Later     | -      | -               | -        |
+| ↳ Other Colors        | -             | -             | Later     | -      | -               | -        |
 | Gradients             |               |               |           |        |                |           |
 | Patterns              |               |               |           |        |                |           |
 | **[Layout](https://github.com/mozilla/protocol-design-tokens/tree/master/protocol-layout)**            |               |               |           |        |                |           |
