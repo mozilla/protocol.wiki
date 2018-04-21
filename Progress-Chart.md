@@ -1,11 +1,14 @@
 This is still a WIP. The idea for the chart is to track the status of all the different sections of the design system across our different deliverables.
 
 ## **Key**
-| Label | Definition                              |
-| ----- | ----------------------------------------|
-| Soon  | Before PDX Work Week (April 20 - May 7) |
-| PDX   | During PDX Work Week (May 7 - May 11)   |
-| Later | After PDX Work Week  (May 11 - ∞)       |
+| Label   | Definition                              |
+| ------- | ----------------------------------------|
+| ✅ Done | Completed                                |
+| 🚧 WIP  | Currently being worked on                |
+| Soon    | Before PDX Work Week (April 20 - May 7) |
+| 🌹 PDX  | During PDX Work Week (May 7 - May 11)   |
+| Later   | After PDX Work Week  (May 11 - ∞)       |
+| -       | Not Planned                             |
 
 # **Colors**
 |                                  | Design Tokens | CSS Framework | Sketch Plugin | Symbol Library | Written Guidelines | Design Decisions |
