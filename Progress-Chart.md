@@ -4,10 +4,10 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 | Label   | Definition                              |
 | ------- | ----------------------------------------|
 | ✅ Done | Completed                               |
-| 🚧 WIP  | Work currently in progress              |
-| Soon    | Before PDX Work Week (April 20 - May 7) |
-| 🌹 PDX  | During PDX Work Week (May 7 - May 11)   |
-| Later   | After PDX Work Week  (May 11 - ∞)       |
+| 🚧 WIP  | Work In progress              |
+| Soon    | Before May 7                            |
+| 🌹 PDX  | During May 7 - May 11                   |
+| Later   | After May 11                            |
 | -       | Not Planned                             |
 
 # **Colors**
