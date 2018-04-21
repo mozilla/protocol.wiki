@@ -38,18 +38,21 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 | ↳ Scale                          | Soon          | Soon          | Later         | 🚧 WIP         | Later              | 🚧 WIP           |
 | ↳ Color                          | Soon          | Soon          | Later         | 🚧 WIP         | Later              | 🚧 WIP           |
 | ↳ Emphasis                       | Soon          | Soon          | Later         | 🚧 WIP         | Later              | 🚧 WIP           |
-| ↳ Links                          | Soon     | 🚧 WIP [#47](https://github.com/mozilla/protocol/pull/47) | Later | 🚧 WIP | Later | 🚧 WIP |
+| ↳ Links                          | Soon          | 🚧 [#47](https://github.com/mozilla/protocol/pull/47) | Later | 🚧 WIP | Later | 🚧 WIP |
 | ↳ Lists                          | Soon          | Soon          | Later         | 🚧 WIP         | Later              | 🚧 WIP           |
 
 # **Assets**
 |                                  | Design Tokens | CSS Framework | Sketch Plugin | Symbol Library | Written Guidelines | Design Decisions |
 | -------------------------------- | ------------- | ------------- | ------------- | -------------- | ------------------ | ---------------- |
-| Icons                            |               |               |               |                |                    |                  |
-| ↳ Action                         |               |               |               |                |                    |                  |
-| ↳ Social                         |               |               |               |                |                    |                  |
-| Logos                            |               |               |               |                |                    |                  |
-| Pictograms                       |               |               |               |                |                    |                  |
-| Devices                          |               |               |               |                |                    |                  |
+| Icons                            | 🚧 WIP        | -             | -             | 🚧 WIP          | Later              | 🚧 WIP           |
+| ↳ Action                         | 🌹 PDX        | -             | -             | 🌹 PDX          | Later              | 🌹 PDX           |
+| ↳ Social                         | ✅ Done       | -             | -             | ✅ Done         | Later              | ✅ Done          |
+| Logos                            | Soon          | -             | -             | Soon           | Later              | ✅ Done          |
+| Pictograms                       | Later         | -             | -             | Later          | Later              | Later            |
+| Devices                          | Later         | -             | -             | 🌹 PDX          | Later             | ✅ Do            |
+| ↳ Browser                        | -             | 🌹 PDX        | -              | 🌹 PDX         | Later              | ✅ Do            |
+| ↳ Laptop                         | -             | Later         | -              | Later          | Later             | Later            |
+| ↳ Phone                          | -             | Later         | -              | Later          | Later             | Later            |
 
 # **Buttons**
 |                                  | Design Tokens | CSS Framework | Sketch Plugin | Symbol Library | Written Guidelines | Design Decisions |
