@@ -20,26 +20,26 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 # **Layout**
 |                                  | Design Tokens | CSS Framework | Sketch Plugin | Symbol Library | Written Guidelines | Design Decisions |
 | -------------------------------- | ------------- | ------------- | ------------- | -------------- | ------------------ | ---------------- |
-| Spacing                          |               |               |               |                |                    |                  |
-| ↳ Units                          |               |               |               |                |                    |                  |
-| ↳ Margins and Padding            |               |               |               |                |                    |                  |
-| Grid System                      |               |               |               |                |                    |                  |
-| ↳ Columns                        |               |               |               |                |                    |                  |
-| ↳ Gutters                        |               |               |               |                |                    |                  |
-| Breakpoints                      |               |               |               |                |                    |                  |
+| Spacing                          | ✅ Done       | -             | Later         | ✅ Done         | Later              | 🚧 WIP           |
+| ↳ Units                          | ✅ Done       | -             | Later         | ✅ Done         | Later              | 🚧 WIP           |
+| ↳ Margins and Padding            | ✅ Done       | -             | Later         | ✅ Done         | Later              | 🚧 WIP           |
+| Grid System                      | ✅ Done       | -             | Later         | ✅ Done         | Later              | 🚧 WIP           |
+| ↳ Columns                        | ✅ Done       | -             | Later         | ✅ Done         | Later              | 🚧 WIP           |
+| ↳ Gutters                        | ✅ Done       | -             | Later         | ✅ Done         | Later              | 🚧 WIP           |
+| Breakpoints                      | ✅ Done       | -             | Later         | ✅ Done         | Later              | 🚧 WIP           |
 
 # **Typography**
 |                                  | Design Tokens | CSS Framework | Sketch Plugin | Symbol Library | Written Guidelines | Design Decisions |
 | -------------------------------- | ------------- | ------------- | ------------- | -------------- | ------------------ | ---------------- |
-| Fonts                            |               |               |               |                |                    |                  |
-| ↳ Mozilla Fonts                  |               |               |               |                |                    |                  |
-| ↳ Other Fonts                    |               |               |               |                |                    |                  |
-| Styles                           |               |               |               |                |                    |                  |
-| ↳ Scale                          |               |               |               |                |                    |                  |
-| ↳ Color                          |               |               |               |                |                    |                  |
-| ↳ Emphasis                       |               |               |               |                |                    |                  |
-| ↳ Links                          |               |               |               |                |                    |                  |
-| ↳ Lists                          |               |               |               |                |                    |                  |
+| Fonts                            | Later         | ✅ Done       | Later         | -              | Later              | ✅ Done          |
+| ↳ Mozilla Fonts                  | Later         | ✅ Done       | Later         | -              | Later              | ✅ Done          |
+| ↳ Other Fonts                    | Later         | -             | Later         | -              | -                  | ✅ Done          |
+| Styles                           | Soon          | Soon          | Later         | 🚧 WIP         | Later              | 🚧 WIP           |
+| ↳ Scale                          | Soon          | Soon          | Later         | 🚧 WIP         | Later              | 🚧 WIP           |
+| ↳ Color                          | Soon          | Soon          | Later         | 🚧 WIP         | Later              | 🚧 WIP           |
+| ↳ Emphasis                       | Soon          | Soon          | Later         | 🚧 WIP         | Later              | 🚧 WIP           |
+| ↳ Links                          | Soon     | 🚧 WIP [#47](https://github.com/mozilla/protocol/pull/47) | Later | 🚧 WIP | Later | 🚧 WIP |
+| ↳ Lists                          | Soon          | Soon          | Later         | 🚧 WIP         | Later              | 🚧 WIP           |
 
 # **Assets**
 |                                  | Design Tokens | CSS Framework | Sketch Plugin | Symbol Library | Written Guidelines | Design Decisions |
