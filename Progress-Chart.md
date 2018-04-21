@@ -14,9 +14,9 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 |                                  | Design Tokens | CSS Framework | Sketch Plugin | Symbol Library | Written Guidelines | Design Decisions |
 | -------------------------------- | ------------- | ------------- | ------------- | -------------- | ------------------ | ---------------- |
 | Solid Colors                     | ✅ Done       | -              | ✅ Done       | ✅ Done        | Later              | 🚧 WIP           |
-| ↳ Brand Colors                   | ✅ Done       | -              | ✅ Done       | ✅ Done        | Later              | 🚧 WIP           |
-| ↳ UI Colors                      | 🚧 WIP        | -              | Soon          | Soon          | Later              | 🚧 WIP           |
-| ↳ Other Colors                   | -             | -              | Later        | -              | -                  | -                |
+| ↳ Brand                          | ✅ Done       | -              | ✅ Done       | ✅ Done        | Later              | 🚧 WIP           |
+| ↳ UI                             | 🚧 WIP        | -              | Soon          | Soon          | Later              | 🚧 WIP           |
+| ↳ Other                          | -             | -              | Later        | -              | -                  | -                |
 | Gradients                        | ✅ Done       | -              | ✅ Done       | Later          | Later              | Later            |
 | Patterns                         | Later         | -              | Later         | Later         | Later              | Later            |
 
@@ -25,7 +25,8 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 | -------------------------------- | ------------- | ------------- | ------------- | -------------- | ------------------ | ---------------- |
 | Spacing                          | ✅ Done       | -             | Later         | ✅ Done         | Later              | 🚧 WIP           |
 | ↳ Units                          | ✅ Done       | -             | Later         | ✅ Done         | Later              | 🚧 WIP           |
-| ↳ Margins and Padding            | ✅ Done       | -             | Later         | ✅ Done         | Later              | 🚧 WIP           |
+| ↳ Margins                        | ✅ Done       | -             | Later         | ✅ Done         | Later              | 🚧 WIP           |
+| ↳ Padding                        | ✅ Done       | -             | Later         | ✅ Done         | Later              | 🚧 WIP           |
 | Grid System                      | ✅ Done       | -             | Later         | ✅ Done         | Later              | 🚧 WIP           |
 | ↳ Columns                        | ✅ Done       | -             | Later         | ✅ Done         | Later              | 🚧 WIP           |
 | ↳ Gutters                        | ✅ Done       | -             | Later         | ✅ Done         | Later              | 🚧 WIP           |
