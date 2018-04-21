@@ -3,8 +3,8 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 ## **Key**
 | Label   | Definition                              |
 | ------- | ----------------------------------------|
-| ✅ Done | Completed                                |
-| 🚧 WIP  | Currently being worked on                |
+| ✅ Done | Completed                               |
+| 🚧 WIP  | Work currently in progress              |
 | Soon    | Before PDX Work Week (April 20 - May 7) |
 | 🌹 PDX  | During PDX Work Week (May 7 - May 11)   |
 | Later   | After PDX Work Week  (May 11 - ∞)       |
@@ -60,53 +60,54 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 # **Buttons**
 |                                  | Design Tokens | CSS Framework | Sketch Plugin | Symbol Library | Written Guidelines | Design Decisions |
 | -------------------------------- | ------------- | ------------- | ------------- | -------------- | ------------------ | ---------------- |
-| Style                            |               |               |               |                |                    |                  |
-| Types                            |               |               |               |                |                    |                  |
-| ↳ Primary, Secondary, Ghost, etc |               |               |               |                |                    |                  |
-| ↳ Download (Firefox)             |               |               |               |                |                    |                  |
-| ↳ Subscribe (Podcasts, RSS)      |               |               |               |                |                    |                  |
-| ↳ Available on App Store         |               |               |               |                |                    |                  |
-| Sizes (sm, md, lg)               |               |               |               |                |                    |                  |
-| Behavior (hover, active, focus)  |               |               |               |                |                    |                  |
+| Style                            | -             | 🌹 PDX        | -             | 🌹 PDX          | Later              | 🌹 PDX           |
+| Types                            | -             | 🌹 PDX        | -             | 🌹 PDX          | Later              | 🌹 PDX           |
+| ↳ Primary, Secondary, Ghost, etc | -             | 🌹 PDX        | -             | 🌹 PDX          | Later              | 🌹 PDX           |
+| ↳ Download (Firefox)             | -             | 🌹 PDX        | -             | 🌹 PDX          | Later              | 🌹 PDX           |
+| ↳ Subscribe (Podcasts, RSS)      | -             | Later         | -             | Later          | Later              | Later            |
+| ↳ Available on App Store         | -             | Later         | -             | Later          | Later              | Later            |
+| Sizes (sm, md, lg)               | -             | 🌹 PDX        | -             | 🌹 PDX          | Later              | 🌹 PDX           |
+| Behavior (hover, active, focus)  | -             | 🌹 PDX        | -             | 🌹 PDX          | Later              | 🌹 PDX           |
 
 # **Forms & Inputs**
 |                                  | Design Tokens | CSS Framework | Sketch Plugin | Symbol Library | Written Guidelines | Design Decisions |
 | -------------------------------- | ------------- | ------------- | ------------- | -------------- | ------------------ | ---------------- |
-| Inputs                           |               |               |               |                |                    |                  |
-| ↳ Labels                         |               |               |               |                |                    |                  |
-| ↳ Text Input                     |               |               |               |                |                    |                  |
-|   ↳ Types (Search, Filter, etc.) |               |               |               |                |                    |                  |
-| ↳ Checkboxes                     |               |               |               |                |                    |                  |
-| ↳ Radios                         |               |               |               |                |                    |                  |
-| ↳ Disabled State                 |               |               |               |                |                    |                  |
-| Style                            |               |               |               |                |                    |                  |
-| ↳ Inputs                         |               |               |               |                |                    |                  |
-| ↳ Buttons                        |               |               |               |                |                    |                  |
-| ↳ Hints                          |               |               |               |                |                    |                  |
-| ↳ Validation                     |               |               |               |                |                    |                  |
+| Inputs                           | -             | Later         | -             | Later          | Later              | Later            |
+| ↳ Labels                         | -             | 🌹 PDX        | -             | 🌹 PDX          | Later              | 🌹 PDX           |
+| ↳ Text Input                     | -             | 🌹 PDX        | -             | 🌹 PDX          | Later              | 🌹 PDX           |
+|   ↳ Default                      | -             | 🌹 PDX        | -             | 🌹 PDX          | Later              | 🌹 PDX           |
+|   ↳ Other (Search, Filter, etc.) | -             | Later         | -             | Later          | Later              | Later            |
+| ↳ Checkboxes                     | -             | Later         | -             | Later          | Later              | Later            |
+| ↳ Radios                         | -             | Later         | -             | Later          | Later              | Later            |
+| ↳ Disabled State                 | -             | Later         | -             | Later          | Later              | Later            |
+| Style                            | -             | 🌹 PDX        | -             | 🌹 PDX          | Later              | 🌹 PDX           |
+| ↳ Inputs                         | -             | 🌹 PDX        | -             | 🌹 PDX          | Later              | 🌹 PDX           |
+| ↳ Buttons                        | -             | 🌹 PDX        | -             | 🌹 PDX          | Later              | 🌹 PDX           |
+| ↳ Hints                          | -             | 🌹 PDX        | -             | 🌹 PDX          | Later              | 🌹 PDX           |
+| ↳ Validation                     | -             | 🌹 PDX        | -             | 🌹 PDX          | Later              | 🌹 PDX           |
 
 # **Cards**
 |                                  | Design Tokens | CSS Framework | Sketch Plugin | Symbol Library | Written Guidelines | Design Decisions |
 | -------------------------------- | ------------- | ------------- | ------------- | -------------- | ------------------ | ---------------- |
-| Images (1:1, 4:3)                |               |               |               |                |                    |                  |
-| Title                            |               |               |               |                |                    |                  |
-| Description                      |               |               |               |                |                    |                  |
-| Icon                             |               |               |               |                |                    |                  |
-| Sizes (sm, md, lg)               |               |               |               |                |                    |                  |
-| Behavior (hover, active, focus)  |               |               |               |                |                    |                  |
-| Link Preview                     |               |               |               |                |                    |                  |
+| Images (1:1, 4:3)                | -             | 🌹 PDX        | -             | 🌹 PDX          | Later              | 🌹 PDX           |
+| Title                            | -             | 🌹 PDX        | -             | 🌹 PDX          | Later              | 🌹 PDX           |
+| Description                      | -             | 🌹 PDX        | -             | 🌹 PDX          | Later              | 🌹 PDX           |
+| Icon(s)                          | -             | 🌹 PDX        | -             | 🌹 PDX          | Later              | 🌹 PDX           |
+| Sizes (sm, md, lg)               | -             | 🌹 PDX        | -             | 🌹 PDX          | Later              | 🌹 PDX           |
+| Behavior (hover, active, focus)  | -             | 🌹 PDX        | -             | 🌹 PDX          | Later              | 🌹 PDX           |
+| Link Preview                     | -             | Later         | -             | 🌹 PDX          | Later              | 🌹 PDX           |
 
 # **Misc. Simple Components**
 |                                  | Design Tokens | CSS Framework | Sketch Plugin | Symbol Library | Written Guidelines | Design Decisions |
 | -------------------------------- | ------------- | ------------- | ------------- | -------------- | ------------------ | ---------------- |
-| Accordion                        |               |               |               |                |                    |                  |
-| Breadcrumb                       |               |               |               |                |                    |                  |
-| Dropdown                         |               |               |               |                |                    |                  |
-| Language Toggle                  |               |               |               |                |                    |                  |
-| Pagination                       |               |               |               |                |                    |                  |
-| Tabs                             |               |               |               |                |                    |                  |
-| Tags                             |               |               |               |                |                    |                  |
-| Tooltips                         |               |               |               |                |                    |                  |
+| Accordion                        | -             | Later         | -             | Later          | Later              | Later            |
+| Breadcrumb                       | -             | Later         | -             | Later          | Later              | Later            |
+| Dropdown                         | -             | Later         | -             | Later          | Later              | Later            |
+| Language Toggle                  | -             | Later         | -             | Later          | Later              | Later            |
+| Pagination                       | -             | Later         | -             | Later          | Later              | Later            |
+| Tabs                             | -             | Later         | -             | Later          | Later              | Later            |
+| Tags                             | -             | Later         | -             | Later          | Later              | Later            |
+| Tooltips                         | -             | Later         | -             | Later          | Later              | Later            |
 
 # **Navigation**
 |                                  | Design Tokens | CSS Framework | Sketch Plugin | Symbol Library | Written Guidelines | Design Decisions |
@@ -115,47 +116,49 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 | ↳ Header                         |               |               |               |                |                    |                  |
 | ↳ Footer                         |               |               |               |                |                    |                  |
 | Local                            |               |               |               |                |                    |                  |
-| ↳ Horizontal                     |               |               |               |                |                    |                  |
+| ↳ Horizontal                     | -             | Later         | -             | Later          | Later              | Later            |
 | ↳ Vertical                       |               |               |               |                |                    |                  |
 
 # **Hero Billboard**
 |                                  | Design Tokens | CSS Framework | Sketch Plugin | Symbol Library | Written Guidelines | Design Decisions |
 | -------------------------------- | ------------- | ------------- | ------------- | -------------- | ------------------ | ---------------- |
+|                                  | -             | Later         | -             | Later          | Later              | Later            |
 
 # **Modal**
 |                                  | Design Tokens | CSS Framework | Sketch Plugin | Symbol Library | Written Guidelines | Design Decisions |
 | -------------------------------- | ------------- | ------------- | ------------- | -------------- | ------------------ | ---------------- |
-| Confirmation Modal               |               |               |               |                |                    |                  |
-| Tour Modal                       |               |               |               |                |                    |                  |
-| ↳ Container                      |               |               |               |                |                    |                  |
-| ↳ Navigation                     |               |               |               |                |                    |                  |
-| ↳ Image(s)                       |               |               |               |                |                    |                  |
+| Confirmation Modal               | -             | Later         | -             | Later          | Later              | Later            |
+| Tour Modal                       | -             | Later         | -             | Later          | Later              | Later            |
+| ↳ Container                      | -             | Later         | -             | Later          | Later              | Later            |
+| ↳ Navigation                     | -             | Later         | -             | Later          | Later              | Later            |
+| ↳ Image(s)                       | -             | Later         | -             | Later          | Later              | Later            |
 
 # **Motion**
 |                                  | Design Tokens | CSS Framework | Sketch Plugin | Symbol Library | Written Guidelines | Design Decisions |
 | -------------------------------- | ------------- | ------------- | ------------- | -------------- | ------------------ | ---------------- |
-| Progress Indicator               |               |               |               |                |                    |                  |
-| Transitions                      |               |               |               |                |                    |                  |
-| Loading States                   |               |               |               |                |                    |                  |
+| Progress Indicator               | -             | Later         | -             | Later          | Later              | Later            |
+| Transitions                      | -             | Later         | -             | Later          | Later              | Later            |
+| Loading States                   | -             | Later         | -             | Later          | Later              | Later            |
 
 # **Audio**
 |                                  | Design Tokens | CSS Framework | Sketch Plugin | Symbol Library | Written Guidelines | Design Decisions |
 | -------------------------------- | ------------- | ------------- | ------------- | -------------- | ------------------ | ---------------- |
-| Player                           |               |               |               |                |                    |                  |
-| ↳ Tracking                       |               |               |               |                |                    |                  |
-| ↳ Actions (Play, Pause, etc.)    |               |               |               |                |                    |                  |
-| Container                        |               |               |               |                |                    |                  |
-| ↳ Image                          |               |               |               |                |                    |                  |
-| ↳ Title                          |               |               |               |                |                    |                  |
-| ↳ Description                    |               |               |               |                |                    |                  |
-| ↳ Actions (Share, Subscribe, etc)|               |               |               |                |                    |                  |
+| Player                           | -             | Later         | -             | Later          | Later              | Later            |
+| ↳ Tracking                       | -             | Later         | -             | Later          | Later              | Later            |
+| ↳ Actions (Play, Pause, etc.)    | -             | Later         | -             | Later          | Later              | Later            |
+| Container                        | -             | Later         | -             | Later          | Later              | Later            |
+| ↳ Image                          | -             | Later         | -             | Later          | Later              | Later            |
+| ↳ Title                          | -             | Later         | -             | Later          | Later              | Later            |
+| ↳ Description                    | -             | Later         | -             | Later          | Later              | Later            |
+| ↳ Actions (Share, Subscribe, etc)| -             | Later         | -             | Later          | Later              | Later            |
 
 # **Video**
 |                                  | Design Tokens | CSS Framework | Sketch Plugin | Symbol Library | Written Guidelines | Design Decisions |
 | -------------------------------- | ------------- | ------------- | ------------- | -------------- | ------------------ | ---------------- |
-| Player                           |               |               |               |                |                    |                  |
-| Container                        |               |               |               |                |                    |                  |
+| Player                           | -             | Later         | -             | Later          | Later              | Later            |
+| Container                        | -             | Later         | -             | Later          | Later              | Later            |
 
 # **Data Visualization**
 |                                  | Design Tokens | CSS Framework | Sketch Plugin | Symbol Library | Written Guidelines | Design Decisions |
 | -------------------------------- | ------------- | ------------- | ------------- | -------------- | ------------------ | ---------------- |
+|                                  | -             | Later         | -             | Later          | Later              | Later            |
