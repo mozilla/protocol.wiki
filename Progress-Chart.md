@@ -22,10 +22,10 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 # **Layout**
 |                                  | Tokens                        | Framework                     | Plugin                        | Symbols                       | Guidelines                    | Decisions                     |
 | -------------------------------- | ----------------------------- | ----------------------------- | ----------------------------- | ----------------------------- | ----------------------------- | ----------------------------- |
-| Spacing Units                    | Done                          | -                             | Later                         | Done                          | Later                         | WIP                           |
-| Margins                          | Done                          | -                             | Later                         | Done                          | Later                         | WIP                           |
-| Padding                          | Done                          | -                             | Later                         | Done                          | Later                         | WIP                           |
-| Columns                          | Done                          | -                             | Later                         | Done                          | Later                         | WIP                           |
+| Spacing Units                    | Done                          | -                             | [Later](https://git.io/vpONK) | [Done](https://git.io/vpONV)  | Later                         | WIP                           |
+| Margins                          | Done                          | -                             | [Later](https://git.io/vpONX) | [Done](https://git.io/vpONM)  | Later                         | WIP                           |
+| Padding                          | Done                          | -                             | [Later](https://git.io/vpOND) | [Done](https://git.io/vpONy)  | Later                         | WIP                           |
+| Columns                          | Done                          | -                             | [Later](https://git.io/vpONH) | [Done](https://git.io/vpON7)  | Later                         | WIP                           |
 | Gutters                          | Done                          | -                             | [Later](https://git.io/vpOb6) | [Done](https://git.io/vpObi)  | Later                         | WIP                           |
 | Breakpoints                      | Done                          | -                             | [Later](https://git.io/vpObr) | [Done](https://git.io/vpObK)  | Later                         | WIP                           |
 
