@@ -3,8 +3,6 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 ## **Key**
 | Label | Definition               |
 | ------| ------------------------ |
-| Done ✅  | Completed                |
-| WIP   | In progress              |
 | Soon  | Before May 7             |
 | PDX 🌹   | During May 7 - May 11    |
 | Later | After May 11             |
@@ -13,26 +11,26 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 |                                  | Design Tokens                 | CSS Framework                 | Sketch Plugin                 | Symbol Library                | Written Guidelines            | Design Decision               |
 | -------------------------------- | ----------------------------- | ----------------------------- | ----------------------------- | ----------------------------- | ----------------------------- | ----------------------------- |
 | **Colors**                       |                               |                               |                               |                               |                               |                               |
-| - Brand Colors                   | Done ✅                          | -                             | [Done ✅](https://git.io/vpOFn)  | [Done ✅](https://git.io/vpOFG)  | [Later](https://git.io/vpOAC) | WIP                           |
-| - UI Colors                      | WIP                           | -                             | [Soon](https://git.io/vpOFu)  | [Soon](https://git.io/vpOF0)  | [Later](https://git.io/vpOAB) | WIP                           |
+| - Brand Colors                   | Done ✅                          | -                             | [Done ✅](https://git.io/vpOFn)  | [Done ✅](https://git.io/vpOFG)  | [Later](https://git.io/vpOAC) | In progress                   |
+| - UI Colors                      | In progress                   | -                             | [Soon](https://git.io/vpOFu)  | [Soon](https://git.io/vpOF0)  | [Later](https://git.io/vpOAB) | In progress                   |
 | - Other Colors                   | -                             | -                             | [Later](https://git.io/vpOFo) | -                             | -                             | -                             |
 | - Gradients                      | Done ✅                          | -                             | [Done ✅](https://git.io/vpOF1)  | [Later](https://git.io/vpOFD) | [Later](https://git.io/vpOAE) | Later                         |
 | - Patterns                       | Later                         | -                             | [Later](https://git.io/vpOb4) | [Later](https://git.io/vpObE) | [Later](https://git.io/vpOAu) | Later                         |
 | **Layout**                       |                               |                               |                               |                               |                               |                               |
-| - Units                          | Done ✅                          | -                             | [Later](https://git.io/vpONK) | [Done ✅](https://git.io/vpONV)  | [Later](https://git.io/vpOAw) | WIP                           |
-| - Margins                        | Done ✅                          | -                             | [Later](https://git.io/vpONX) | [Done ✅](https://git.io/vpONM)  | [Later](https://git.io/vpOAK) | WIP                           |
-| - Padding                        | Done ✅                          | -                             | [Later](https://git.io/vpOND) | [Done ✅](https://git.io/vpONy)  | [Later](https://git.io/vpOAi) | WIP                           |
-| - Columns                        | Done ✅                          | -                             | [Later](https://git.io/vpONH) | [Done ✅](https://git.io/vpON7)  | [Later](https://git.io/vpOAX) | WIP                           |
-| - Gutters                        | Done ✅                          | -                             | [Later](https://git.io/vpOb6) | [Done ✅](https://git.io/vpObi)  | [Later](https://git.io/vpOAM) | WIP                           |
-| - Breakpoints                    | Done ✅                          | -                             | [Later](https://git.io/vpObr) | [Done ✅](https://git.io/vpObK)  | [Later](https://git.io/vpOAy) | WIP                           |
+| - Units                          | Done ✅                          | -                             | [Later](https://git.io/vpONK) | [Done ✅](https://git.io/vpONV)  | [Later](https://git.io/vpOAw) | In progress                   |
+| - Margins                        | Done ✅                          | -                             | [Later](https://git.io/vpONX) | [Done ✅](https://git.io/vpONM)  | [Later](https://git.io/vpOAK) | In progress                   |
+| - Padding                        | Done ✅                          | -                             | [Later](https://git.io/vpOND) | [Done ✅](https://git.io/vpONy)  | [Later](https://git.io/vpOAi) | In progress                   |
+| - Columns                        | Done ✅                          | -                             | [Later](https://git.io/vpONH) | [Done ✅](https://git.io/vpON7)  | [Later](https://git.io/vpOAX) | In progress                   |
+| - Gutters                        | Done ✅                          | -                             | [Later](https://git.io/vpOb6) | [Done ✅](https://git.io/vpObi)  | [Later](https://git.io/vpOAM) | In progress                   |
+| - Breakpoints                    | Done ✅                          | -                             | [Later](https://git.io/vpObr) | [Done ✅](https://git.io/vpObK)  | [Later](https://git.io/vpOAy) | In progress                   |
 | **Typography**                   |                               |                               |                               |                               |                               |                               |
 | - Mozilla Fonts                  | Later                         | Done ✅                          | Later                         | -                             | Later                         | Done ✅                          |
 | - Other Fonts                    | Later                         | -                             | Later                         | -                             | -                             | Done ✅                          |
-| - Type Scale                     | Soon                          | Soon                          | Later                         | WIP                           | Later                         | WIP                           |
-| - Color                          | Soon                          | Soon                          | Later                         | WIP                           | Later                         | WIP                           |
-| - Emphasis                       | Soon                          | Soon                          | Later                         | WIP                           | Later                         | WIP                           |
-| - Links                          | Soon                          | [#47](https://github.com/mozilla/protocol/pull/47) | Later    | WIP                           | Later                         | WIP                           |
-| - Lists                          | Soon                          | Soon                          | Later                         | WIP                           | Later                         | WIP                           |
+| - Type Scale                     | Soon                          | Soon                          | Later                         | In progress                   | Later                         | In progress                   |
+| - Color                          | Soon                          | Soon                          | Later                         | In progress                   | Later                         | In progress                   |
+| - Emphasis                       | Soon                          | Soon                          | Later                         | In progress                   | Later                         | In progress                   |
+| - Links                          | Soon                          | [#47](https://github.com/mozilla/protocol/pull/47) | Later    | In progress                   | Later                         | In progress                   |
+| - Lists                          | Soon                          | Soon                          | Later                         | In progress                   | Later                         | In progress                   |
 | **Assets**                       |                               |                               |                               |                               |                               |                               |
 | - Action Icons                   | PDX 🌹                           | -                             | -                             | PDX 🌹                           | Later                         | PDX 🌹                           |
 | - Social Icons                   | Done ✅                          | -                             | -                             | Done ✅                          | Later                         | Done ✅                          |
