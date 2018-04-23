@@ -13,21 +13,21 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 # **Colors**
 |                                  | Tokens                        | Framework                     | Plugin                        | Symbols                       | Guidelines                    | Decisions                     |
 | -------------------------------- | ----------------------------- | ----------------------------- | ----------------------------- | ----------------------------- | ----------------------------- | ----------------------------- |
-| Brand Colors                     | Done                          | -                             | [Done](https://git.io/vpOFn)  | [Done](https://git.io/vpOFG)  | Later                         | WIP                           |
-| UI Colors                        | WIP                           | -                             | [Soon](https://git.io/vpOFu)  | [Soon](https://git.io/vpOF0)  | Later                         | WIP                           |
+| Brand Colors                     | Done                          | -                             | [Done](https://git.io/vpOFn)  | [Done](https://git.io/vpOFG)  | [Later](https://git.io/vpOAC) | WIP                           |
+| UI Colors                        | WIP                           | -                             | [Soon](https://git.io/vpOFu)  | [Soon](https://git.io/vpOF0)  | [Later](https://git.io/vpOAB) | WIP                           |
 | Other Colors                     | -                             | -                             | [Later](https://git.io/vpOFo) | -                             | -                             | -                             |
-| Gradients                        | Done                          | -                             | [Done](https://git.io/vpOF1)  | [Later](https://git.io/vpOFD) | Later                         | Later                         |
-| Patterns                         | Later                         | -                             | [Later](https://git.io/vpOb4) | [Later](https://git.io/vpObE) | Later                         | Later                         |
+| Gradients                        | Done                          | -                             | [Done](https://git.io/vpOF1)  | [Later](https://git.io/vpOFD) | [Later](https://git.io/vpOAE) | Later                         |
+| Patterns                         | Later                         | -                             | [Later](https://git.io/vpOb4) | [Later](https://git.io/vpObE) | [Later](https://git.io/vpOAu) | Later                         |
 
 # **Layout**
 |                                  | Tokens                        | Framework                     | Plugin                        | Symbols                       | Guidelines                    | Decisions                     |
 | -------------------------------- | ----------------------------- | ----------------------------- | ----------------------------- | ----------------------------- | ----------------------------- | ----------------------------- |
-| Spacing Units                    | Done                          | -                             | [Later](https://git.io/vpONK) | [Done](https://git.io/vpONV)  | Later                         | WIP                           |
-| Margins                          | Done                          | -                             | [Later](https://git.io/vpONX) | [Done](https://git.io/vpONM)  | Later                         | WIP                           |
-| Padding                          | Done                          | -                             | [Later](https://git.io/vpOND) | [Done](https://git.io/vpONy)  | Later                         | WIP                           |
-| Columns                          | Done                          | -                             | [Later](https://git.io/vpONH) | [Done](https://git.io/vpON7)  | Later                         | WIP                           |
-| Gutters                          | Done                          | -                             | [Later](https://git.io/vpOb6) | [Done](https://git.io/vpObi)  | Later                         | WIP                           |
-| Breakpoints                      | Done                          | -                             | [Later](https://git.io/vpObr) | [Done](https://git.io/vpObK)  | Later                         | WIP                           |
+| Units                            | Done                          | -                             | [Later](https://git.io/vpONK) | [Done](https://git.io/vpONV)  | [Later](https://git.io/vpOAw) | WIP                           |
+| Margins                          | Done                          | -                             | [Later](https://git.io/vpONX) | [Done](https://git.io/vpONM)  | [Later](https://git.io/vpOAK) | WIP                           |
+| Padding                          | Done                          | -                             | [Later](https://git.io/vpOND) | [Done](https://git.io/vpONy)  | [Later](https://git.io/vpOAi) | WIP                           |
+| Columns                          | Done                          | -                             | [Later](https://git.io/vpONH) | [Done](https://git.io/vpON7)  | [Later](https://git.io/vpOAX) | WIP                           |
+| Gutters                          | Done                          | -                             | [Later](https://git.io/vpOb6) | [Done](https://git.io/vpObi)  | [Later](https://git.io/vpOAM) | WIP                           |
+| Breakpoints                      | Done                          | -                             | [Later](https://git.io/vpObr) | [Done](https://git.io/vpObK)  | [Later](https://git.io/vpOAy) | WIP                           |
 
 # **Typography**
 |                                  | Tokens                        | Framework                     | Plugin                        | Symbols                       | Guidelines                    | Decisions                     |
