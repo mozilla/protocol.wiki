@@ -4,7 +4,7 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 | Label   | Definition                              |
 | ------- | ----------------------------------------|
 | ✅ Done | Completed                               |
-| 🚧 WIP  | Work In progress              |
+| 🚧 WIP  | In progress                             |
 | Soon    | Before May 7                            |
 | 🌹 PDX  | During May 7 - May 11                   |
 | Later   | After May 11                            |
