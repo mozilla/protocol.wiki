@@ -13,7 +13,7 @@ This is still a WIP. The idea for the chart is to track the status of all the di
 # **Colors**
 |                                  | Tokens        | Framework     | Plugin        | Symbols        | Guidelines         |        Decisions |
 | -------------------------------- | ------------- | ------------- | ------------- | -------------- | ------------------ | ---------------- |
-| Solid Colors                     | Done ✅       | -              | Done ✅       | Done ✅        | Later              | WIP 🚧           |
+| Solid Colors | Done ✅ | - | Done ✅ | [Done](https://github.com/mozilla/protocol/projects/2#card-9183648) ✅ | [Later](#card-9183648) #card-9183648 | WIP 🚧 |
 | ↳ Brand                          | Done ✅       | -              | Done ✅       | Done ✅        | Later              | WIP 🚧           |
 | ↳ UI                             | WIP 🚧        | -              | Soon          | Soon          | Later              | WIP 🚧           |
 | ↳ Other                          | -             | -              | Later        | -              | -                  | -                |
