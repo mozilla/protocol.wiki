@@ -2,7 +2,7 @@
 > "We are committed to an internet that includes all the peoples of the earth — where a person’s demographic characteristics do not determine their online access, opportunities, or quality of experience." – Mozilla Manifesto Addendum
 
 
-Not only required by regulation by many governments and other authorities, accessibility (often written “a11y”) for people of diverse abilities on Mozilla.org is one of the most visible public expressions of our Mozillian values. For many web creators, we set the example. Many accessibility best practices — such as accessible color contrast ratios and clear page content hierarchies — are also best practices for user-centered design. While these user-centered and a11y best practices may feel constraining, one can safely assume the needs of all users are met when the needs of people of diverse abilities are met. 
+Not only required by regulation by many governments and other authorities, accessibility (often written “a11y”) for people of diverse abilities on Mozilla.org is one of the most visible public expressions of our Mozillian values. For many web creators, we set the example. Many accessibility best practices — such as accessible color contrast ratios and clear page content hierarchies — are also best practices for [user-centered design](https://en.wikipedia.org/wiki/User-centered_design). While these user-centered and a11y best practices may feel constraining, one can safely assume the needs of all users are met when the needs of people of diverse abilities are met. 
 
 We’ve included guidelines and several resources here, but please reach out to the Mozilla.org team if you have any questions about web accessibility. 
 
