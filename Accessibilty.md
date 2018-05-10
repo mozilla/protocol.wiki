@@ -2,7 +2,9 @@
 > "We are committed to an internet that includes all the peoples of the earth — where a person’s demographic characteristics do not determine their online access, opportunities, or quality of experience." – Mozilla Manifesto Addendum
 
 
-Not only required by regulation by many governments and other authorities, accessibility (often written “a11y”) for people of diverse abilities on Mozilla.org is one of the most visible public expressions of our Mozillian values. For many web creators, we set the example. Many accessibility best practices — such as accessible color contrast ratios and clear page content hierarchies — are also best practices for [user-centered design](https://en.wikipedia.org/wiki/User-centered_design). While these user-centered and a11y best practices may feel constraining, one can safely assume the needs of all users are met when the needs of people of diverse abilities are met. 
+People of diverse abilities can be visually impaired, hearing impaired, cognitively impaired, or any permutation of this or other diverse ability states. Not only required by regulation by many governments and other authorities, accessibility (often written “a11y”) for people of diverse abilities on Mozilla.org is one of the most visible public expressions of our Mozillian values. For many web creators, we set the example. 
+
+Many accessibility best practices — such as accessible color contrast ratios and clear page content hierarchies — are also best practices for [user-centered design](https://en.wikipedia.org/wiki/User-centered_design). While these user-centered and a11y best practices may feel constraining, one can safely assume the needs of all users are met when the needs of people of diverse abilities are met.  
 
 We’ve included guidelines and several resources here, but please reach out to the Mozilla.org team if you have any questions about web accessibility. 
 
@@ -25,6 +27,15 @@ Selected specific practice guidelines based on the four principles for copy and 
 
 ## Guidelines for Copy
 
+The [WAI has provided tips for writing for accessibility](https://www.w3.org/WAI/gettingstarted/tips/writing.html), and we recommend all writers read that page. However, here's some selected guidelines to follow: 
+
+* **Avoid using interaction terms that are literal** like "click" or "tap", as users of diverse abilities have diverse interaction methods based on their needs. Use terms like "choose" or "select". 
+* **Ensure your content follows a recognizable hierarchical structure**. The Mozilla.org design system should take care of this, but please let the Mozilla.org team know if you feel this structural hierarchy is missing or lacking in any way. 
+* **Inline link text should be descriptive**. Avoid phrases like 'To learn more about Mozilla, [click here](http://mozilla.org).', but do use phrases like '[Learn more about Mozilla. ](http://Mozilla.org)'.
+* To serve all users, **audiovisual content should have a transcript or captioning.** 
+
+The best way to test your text for accessibility is to listen to the screen reader announce your text. You can turn your screen reader on in any of your devices' preferences. Please ask the Mozilla.org team if you need help. 
+
 ## Guidelines for Visual Design
 
 TK
@@ -41,6 +52,9 @@ The alt attribute provides a text alternative for display when an image or illus
 * **Never use the image file name as alt text**: “mycat.jpg” is meaningless.
 * Keep alt text to **256 characters or fewer**. If you are having trouble with this, please ask the Mozilla.org team for assistance.
 * For consistency, convenience, and efficiency, **The Mozilla.org team has created an alternative text table for all reusable icons and pictograms.** 
+
+
+
 
 ## Universal Alternative Text Table for Reusable Mozilla.org Iconography and Pictograms
 
