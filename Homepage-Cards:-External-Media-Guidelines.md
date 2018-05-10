@@ -10,7 +10,7 @@ For security reasons, videos from Vimeo, DailyMotion, or any platform other than
 
 ## Text
 
-In order to maintain content quality, consistency, and security, we cannot link directly to a non-Mozilla article, blog post, or other text-based media on Mozilla.org homepage cards. We recommend using a self-hosted blog post or article describing and linking to the text-based media to be featured. 
+In order to maintain content quality, consistency, and security, we cannot link directly to a non-Mozilla article, blog post, or other text-based media on Mozilla.org homepage cards. We recommend deploying a blog post or article hosted by Mozilla.org describing and linking to the text-based media to be featured. 
 
 ## Audio
 
