@@ -6,9 +6,9 @@ Not only required by regulation by many governments and other authorities, acces
 
 We’ve included guidelines and several resources here, but please reach out to the Mozilla.org team if you have any questions about web accessibility. 
 
-## Guidelines
+## Overall Guidelines
 
-Just like HTML, CSS, and other web standards, web accessibility guidelines are developed by the [World Wide Web Consortium (W3C)](https://www.w3.org/), of which Mozilla is a member. These guidelines are developed by a W3C working group called the [Web Accessibility Initiative (WAI)](https://www.w3.org/WAI/intro/w3c-process), which [proposed updated accessibility guidelines](https://www.w3.org/TR/WCAG21/#background-on-wcag-2) in April 2018. It is highly likely that the European Union will codify these guidelines as required by law, similar to [GPDR](https://www.eugdpr.org/) for privacy.  
+Just like HTML, CSS, and other web standards, web accessibility guidelines are developed by the [World Wide Web Consortium (W3C)](https://www.w3.org/), of which Mozilla is a member. These guidelines are developed by a W3C working group called the [Web Accessibility Initiative (WAI)](https://www.w3.org/WAI/intro/w3c-process), which [proposed updated accessibility guidelines](https://www.w3.org/TR/WCAG21/#background-on-wcag-2) in April 2018. It is highly likely that the European Union will codify these guidelines as required by law, similar to [GDPR](https://www.eugdpr.org/) for privacy.  
 
 [The W3C/WAI Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/WAI/intro/wcag.php) are generated from 4 principles: 
 
@@ -23,3 +23,25 @@ While we will outline the most important W3C a11y guidelines as it pertains to o
 
 Selected specific practice guidelines based on the four principles for copy and visual design are below.  
 
+## Guidelines for Copy
+
+## Guidelines for Visual Design
+
+TK
+
+## Alternative Text (alt text) for Images and Illustrations 
+
+The alt attribute provides a text alternative for display when an image or illustration isn’t available, and also provides text for screen readers to announce for users of diverse abilities who use them. To hear how alt text is read on a screen reader, we recommend turning on screen readers for any of your devices. Please see the Mozilla.org team for assistance. 
+
+### Guidelines for Alternative Text (alt text)
+
+* **Write the alt text as if it was being read aloud**, fitting in the overall text and object flow of the page. 
+* Sometimes, alt text may be redundant or otherwise unnecessary. While every image should have an alt text attribute, alt text attributes can be "empty". **Please make the decision to have empty alt text attributes collaboratively with the Mozilla.org team.**
+* **Avoid unhelpful alt texts** such as “a picture of my cat”. "Cat that points to the Firefox download button" is an example of more helpful text. Think about the function of the image or what the image is demonstrating. If you conclude that the image is decoration only, please see the Mozilla.org team for assistance.  
+* **Never use the image file name as alt text**: “mycat.jpg” is meaningless.
+* Keep alt text to **256 characters or fewer**. If you are having trouble with this, please ask the Mozilla.org team for assistance.
+* For consistency, convenience, and efficiency, **The Mozilla.org team has created an alternative text table for all reusable icons and pictograms.** 
+
+## Universal Alternative Text Table for Reusable Mozilla.org Iconography and Pictograms
+
+**Table TK ** 
