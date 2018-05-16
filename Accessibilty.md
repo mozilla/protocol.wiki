@@ -2,7 +2,7 @@
 > "We are committed to an internet that includes all the peoples of the earth — where a person’s demographic characteristics do not determine their online access, opportunities, or quality of experience." – Mozilla Manifesto Addendum
 
 
-People of diverse abilities can be visually impaired, hearing impaired, cognitively impaired, or any permutation of this or other diverse ability states. Not only required by regulation by many governments and other authorities, accessibility (often written “a11y”) for people of diverse abilities on Mozilla.org is one of the most visible public expressions of our Mozillian values. For many web creators, we set the example. 
+People of diverse abilities can be visually impaired, hearing impaired, mobility impaired, cognitively impaired, or any permutation of diverse ability states. Not only required by regulation by many governments and other authorities, accessibility (often written “a11y”) for people of diverse abilities on Mozilla.org is one of the most visible public expressions of our Mozillian values. For many web creators, we set the example. 
 
 Many accessibility best practices — such as accessible color contrast ratios and clear page content hierarchies — are also best practices for [user-centered design](https://en.wikipedia.org/wiki/User-centered_design). While these user-centered and a11y best practices may feel constraining, one can safely assume the needs of all users are met when the needs of people of diverse abilities are met.  
 
@@ -29,7 +29,10 @@ Selected specific practice guidelines based on the four principles for copy and 
 
 The [WAI has provided tips for writing for accessibility](https://www.w3.org/WAI/gettingstarted/tips/writing.html), and we recommend all writers read that page. However, here's some selected guidelines to follow: 
 
+* **Use the active voice**. Avoid using "be" verbs in copy. This is also a best practice for usability, as it creates an economy of words and also provides clear direction for user actions and interactions. 
 * **Avoid using interaction terms that are literal** like "click" or "tap", as users of diverse abilities have diverse interaction methods based on their needs. Use terms like "choose" or "select". 
+* **Put the most important information first**. Long introductions means more work for screen readers, and oftentimes users with diverse abilities will listen to text several times. 
+* **Write for clarity**. Aim to write at an eighth grade (Age 12-14) reading level, and avoid jargon, sarcasm, idioms, or far-reaching metaphors.  
 * **Ensure your content follows a recognizable hierarchical structure**. The Mozilla.org design system should take care of this, but please let the Mozilla.org team know if you feel this structural hierarchy is missing or lacking in any way. 
 * **Inline link text should be descriptive**. Avoid phrases like 'To learn more about Mozilla, [click here](http://mozilla.org).', but do use phrases like '[Learn more about Mozilla. ](http://Mozilla.org)'.
 * To serve all users, **audiovisual content should have a transcript or captioning.** 
@@ -46,9 +49,10 @@ The alt attribute provides a text alternative for display when an image or illus
 
 ### Guidelines for Alternative Text (alt text)
 
-* **Write the alt text as if it was being read aloud**, fitting in the overall text and object flow of the page. 
+* **Write the alt text as if it was being read aloud**, fitting in the overall text and object flow of the page. Your alt text should adhere to the Mozilla.org voice and tone guidelines as much as possible, but always put the needs of the user first. 
+* If your title attribute matches your alt text attribute, omit the title attribute.  
 * Sometimes, alt text may be redundant or otherwise unnecessary. While every image should have an alt text attribute, alt text attributes can be "empty". **Please make the decision to have empty alt text attributes collaboratively with the Mozilla.org team.**
-* **Avoid unhelpful alt texts** such as “a picture of my cat”. "Cat that points to the Firefox download button" is an example of more helpful text. Think about the function of the image or what the image is demonstrating. If you conclude that the image is decoration only, please see the Mozilla.org team for assistance.  
+* **Avoid unhelpful alt texts** such as “a picture of my cat”. "Cat that points to the Firefox download button" is an example of more helpful text. Think about the function of the image or what the image is demonstrating. If you conclude that the image is decoration only, please see the Mozilla.org team to discuss adding it using CSS.  
 * **Never use the image file name as alt text**: “mycat.jpg” is meaningless.
 * Keep alt text to **256 characters or fewer**. If you are having trouble with this, please ask the Mozilla.org team for assistance.
 * For consistency, convenience, and efficiency, **The Mozilla.org team has created an alternative text table for all reusable icons and pictograms.** 
