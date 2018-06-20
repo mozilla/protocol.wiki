@@ -4,7 +4,7 @@ When a user performs the desired interaction on a CTA, this is a called a conver
 
 The following are guidelines for creating CTA copy: 
 
-* **2 words** is ideal, 5 words is the maximum allowed.
+* **2 words** is ideal, 4 words is the maximum allowed.
 * **Use title case.** This not only draws attention, but also communicates a command. Prepositions with four letters (e.g.: "Into" or "With", but not "for" or "in") or more should be capitalized.
 * **25 characters or fewer.** Consult with the Mozilla.org design team if the copy requires more than 25 characters. 
 * Include an action-oriented, imperative tense verb, preferably first. Think of it as a command. 
