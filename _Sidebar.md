@@ -1,3 +1,3 @@
 Classes
 
-[link 1](www.example.com)
+[Download Button](https://github.com/mozilla/protocol/wiki/Classes-(Download-Button))
