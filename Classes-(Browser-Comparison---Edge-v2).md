@@ -1,5 +1,3 @@
-
-# Browser Comparison (Edge v2)
 | Classes          | Unique            | Total     |
 |------------------|-------------------|-----------|
 | Protocol         | 15                | 24        |
